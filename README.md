@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Vanshika Rana👋
 
-<!--
-**ranavanshika249-dev/ranavanshika249-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.Tech CSE Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science Engineering student passionate about technology, programming, and building practical projects.
+
+### 💻 Technical Skills
+- C
+- Python
+- Java
+- HTML
+- AR/VR
+
+### 🚀 Projects
+- Care Connect Japan
+- Agri / Farm-to-Market (SIH Project)
+
+### 🌱 Currently Learning
+- Data Structures and Algorithms
+- Software Development
+- Problem Solving
+
+### 🎯 Goals
+To improve my technical skills and build innovative projects.
+
+### 📫 Connect With Me
+- GitHub: @ranavanshika249-dev
